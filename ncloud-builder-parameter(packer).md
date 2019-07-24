@@ -1,7 +1,7 @@
 # ncloud builder parameter
 https://docs.ncloud.com/ko/tool/tool-2-1.html
 
-## # server_image_product_code(2019.07.24)
+## server_image_product_code(2019.07.24)
 
 |               NAME              |       CODE       |
 |:-------------------------------:|:----------------:|
@@ -70,7 +70,7 @@ https://docs.ncloud.com/ko/tool/tool-2-1.html
 | vCPU 32EA, Memory 232GB, [SSD]Disk 2000GB (Booting 50GB/Data 1950GB) | SPSVRSSD00000031 |
 
 
-## # server_product_code(2019.07.24)
+## server_product_code(2019.07.24)
 |      NAME     |       CODE       |
 |:-------------:|:----------------:|
 | centos-7.3-64                             | SPSW0LINUX000046  |
